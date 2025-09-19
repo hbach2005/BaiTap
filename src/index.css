@@ -1,0 +1,191 @@
+html, body {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.auth-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: hidden;
+  background: #fff;
+}
+
+.auth-right {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-right .background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: url('../public/Images/ẢnhLQ.png') center/cover no-repeat;
+  z-index: 1;
+}
+
+.bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.18);
+  z-index: 2;
+}
+.auth-left {
+  flex: 1;
+  background: #fff;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Auth box */
+.auth-box {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  background: transparent;
+}
+
+/* Brand name */
+.brand {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 18px;
+  color: #111;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Toggle Sign In / Sign Up */
+.toggle {
+  display: flex;
+  gap: 0;
+  margin-bottom: 24px;
+  background: #f3f4f6;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+}
+
+.t-btn {
+  flex: 1;
+  padding: 12px 0;
+  border: none;
+  background: transparent;
+  border-radius: 0;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.t-btn.active {
+  background: #2563eb;
+  color: #fff;
+}
+
+/* Form styles */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  font-size: 16px;
+  background: #f8f9fa;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 14px 0;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 8px;
+}
+
+.btn-primary:hover {
+  background: #1746a2;
+}
+
+/* Error */
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+/* Switch */
+.switch {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 15px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .auth-container {
+    flex-direction: column;
+    height: auto;
+    max-width: 100%;
+    border-radius: 0;
+    margin: 0;
+    box-shadow: none;
+  }
+  .auth-right {
+    min-height: 300px;
+    border-radius: 0;
+  }
+}
+
+.social-btn {
+  width: 100%;
+  padding: 12px 0;
+  border-radius: 24px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  color: #111;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.social-btn.apple {
+  background: #111;
+  color: #fff;
+  border: none;
+}
+
+.social-btn img {
+  width: 20px;
+}
